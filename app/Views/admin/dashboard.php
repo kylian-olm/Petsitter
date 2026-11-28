@@ -1,0 +1,1 @@
+<h1>Tableau de bord administrateur</h1><div class="grid"><?php foreach($stats as $nom=>$nombre): ?><article class="card"><h2><?= (int)$nombre ?></h2><p><?= h(ucfirst($nom)) ?></p></article><?php endforeach; ?></div><p><a href="index.php?action=admin-avis">Modération des avis</a></p>

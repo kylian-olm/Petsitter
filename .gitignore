@@ -1,0 +1,9 @@
+# Configuration locale (si vous changez les identifiants MySQL, copiez database.example.php)
+config/database.local.php
+
+# Éditeurs / OS
+*.code-workspace
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
