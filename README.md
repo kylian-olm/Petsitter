@@ -2,7 +2,7 @@
 
 Application web de mise en relation entre **propriétaires d'animaux** et **gardiens bénévoles** du quartier, réalisée en PHP orienté objet avec une architecture **MVC**.
 
-Projet réalisé en BTS SIO (option SLAM), en équipe de 3 étudiants, en 2026.
+Projet d'équipe réalisé en BTS SIO (option SLAM) par 3 étudiants en 2026. Chaque membre a contribué à l'ensemble des modules (annonces, candidatures, avis et administration).
 
 ![Maquette](docs/maquette.png)
 
@@ -85,6 +85,6 @@ PetSitter/
 UPDATE Utilisateur SET is_admin = TRUE WHERE email = 'votre@email.fr';
 ```
 
-## Auteur
+## Équipe
 
-Kylian Oulmou, étudiant en BTS SIO. [GitHub](https://github.com/kylian-olm) · [LinkedIn](https://www.linkedin.com/in/kylian-oulmou-09997327a/)
+Projet réalisé à trois. Dépôt publié par Kylian Oulmou, étudiant en BTS SIO. [GitHub](https://github.com/kylian-olm) · [LinkedIn](https://www.linkedin.com/in/kylian-oulmou-09997327a/)
